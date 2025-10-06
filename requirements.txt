@@ -1,7 +1,4 @@
-streamlit
-langdetect
+streamlit==1.36.0
+numpy==1.26.4
+onnxruntime==1.18.1
 piper-tts
-TTS
-pydub
-onnxruntime
-numpy
