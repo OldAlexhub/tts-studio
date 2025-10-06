@@ -1,7 +1,7 @@
-streamlit>=1.37.0
-langdetect>=1.0.9
-piper-tts>=1.2.0
-TTS>=0.22.0
-pydub>=0.25.1
-onnxruntime==1.18.0
-numpy>=1.24.0
+streamlit
+langdetect
+piper-tts
+TTS
+pydub
+onnxruntime
+numpy
